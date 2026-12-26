@@ -1,0 +1,6 @@
+{
+  "name": "Nuclear Fallout",
+  "description": "The Last 90 Days - 2D Cartoon Survival Adventure Game",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

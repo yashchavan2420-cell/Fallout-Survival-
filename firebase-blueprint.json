@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "UserSave": {
+      "ownerField": "userId",
+      "properties": {
+        "userId": "string",
+        "playerName": "string",
+        "currentChapterId": "number",
+        "maxUnlockedChapterId": "number",
+        "coins": "number",
+        "health": "number",
+        "food": "number",
+        "water": "number",
+        "battery": "number",
+        "air": "number",
+        "hope": "number",
+        "radiation": "number",
+        "energy": "number",
+        "trust": "number",
+        "shelterSecurity": "number",
+        "inventory": "array",
+        "completedChapters": "array",
+        "updatedAt": "timestamp"
+      }
+    }
+  }
+}
